@@ -1,5 +1,3 @@
-# Git and SSH - Getting Started
-
 ## Installing Git
 - First, you'll need to install <a href="https://git-scm.com/downloads">Git</a> on your computer. 
 

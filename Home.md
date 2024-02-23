@@ -1,4 +1,4 @@
-# Fractal Documentation
+### Fractal Documentation
 You can find:
 - How To's
 - Tutorials

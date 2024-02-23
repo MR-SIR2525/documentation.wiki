@@ -4,4 +4,4 @@ You can find:
 - What you need to get started at Fractal
 
 ## Table of Contents
-- ### [How to set up Git and SSH keys](wiki/How to set up Git and SSH keys)
+- ### [[How to set up Git and SSH keys|wiki/How to set up Git and SSH keys]]

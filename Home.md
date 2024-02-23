@@ -5,4 +5,6 @@ You can find:
 
 ## Table of Contents
 - ### [How to set up Git and SSH keys](https://github.com/MR-SIR2525/fractal-documentation/wiki/How-to-set-up-Git-and-SSH-keys)
+- ### [How to set up WSL2 (video)](https://youtu.be/_fntjriRe48?si=lYxbb9nY62iFgyc8)
+- ### [How to set up Docker with WSL (video)](https://youtu.be/5RQbdMn04Oc?si=AeoYDywwHquUoF8A)
 - ### [Curl and SNI](https://chat.openai.com/share/dd7bedad-8598-40f9-a0bc-d57012a6165c)

@@ -1,4 +1,4 @@
-Already installed but can't remember how to start up SSH agent and add your SSH identity? Jump to <a href="https://github.com/MR-SIR2525/fractal-documentation/wiki/How-to-set-up-Git-and-SSH-keys#step-2-add-your-ssh-key-to-the-ssh-agent">Add Your SSH Key to the SSH Agent</a>
+Already installed but can't remember how to start up SSH agent and add your SSH identity? Jump to <a href="#step-2-add-your-ssh-key-to-the-ssh-agent">Add Your SSH Key to the SSH Agent</a>
 
 ## Installing Git
 - First, you'll need to install <a href="https://git-scm.com/downloads">Git</a> on your computer. 

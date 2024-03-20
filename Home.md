@@ -8,3 +8,4 @@ You can find:
 - ### [How to set up WSL2 (video)](https://youtu.be/_fntjriRe48?si=lYxbb9nY62iFgyc8)
 - ### [How to set up Docker with WSL (video)](https://youtu.be/5RQbdMn04Oc?si=AeoYDywwHquUoF8A)
 - ### [Curl and SNI](https://chat.openai.com/share/dd7bedad-8598-40f9-a0bc-d57012a6165c)
+- ### [Why is my computer not showing the second Windows boot option?](https://github.com/MR-SIR2525/fractal-documentation/wiki/Why-is-my-computer-not-showing-the-second-Windows-boot-option%3F)

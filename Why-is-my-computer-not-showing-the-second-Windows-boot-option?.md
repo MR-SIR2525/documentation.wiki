@@ -1,5 +1,5 @@
-Assuming you have 2 SSDs (or drives), here are some common issues and solutions:
-or [Repair/Add entry in Boot Configuration Data (BCD)](#Repair/Add-entry-in-Boot-Configuration-Data-(BCD))
+## Assuming you have 2 SSDs (or drives), here are some common issues and solutions:
+or [jump to Repair/Add entry in Boot Configuration Data (BCD)](#Repair/Add-entry-in-Boot-Configuration-Data-(BCD))
 1. **BIOS/UEFI Settings**:
    - Restart your computer and enter the BIOS/UEFI settings (typically by pressing a key like F2, Del, F10, or Esc, depending on the manufacturer).
    - Look for a boot menu or boot order settings.

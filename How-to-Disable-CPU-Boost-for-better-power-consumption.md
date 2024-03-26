@@ -18,11 +18,12 @@
 
 3. Click Attributes.
 4. Change Value data to 2
-5. Open Power Options and then the Turbo Plan.
-6. Select change advanced power settings.
+5. Now, Control Panel > Hardware and Sound > Power Options. Change Plan settings or create a new plan.
+6. Select "change advanced power settings"
 7. Open Processor power management.
 8. Open Processor performance boost mode.
 9. Change Aggressive to Disabled for both options.
+    - or you can choose one of the efficient modes also.
 10. Hit Apply.
 11. Change for other power plans you plan to use.
 

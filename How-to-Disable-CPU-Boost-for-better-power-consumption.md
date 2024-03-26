@@ -1,8 +1,11 @@
 [Technical](https://www.reddit.com/r/ROGAlly/search?q=flair_name%3A%22Technical%22&restrict_sr=1)
 ### Adding the setting to Power Plan advanced options:
 
-1. Open Registry Editor with Admin Rights.
-2. Go to: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\PowerSettings\54533251-82be-4824-96c1-47b60b740d00\be337238-0d82-4146-a960-4f3749d470c7
+1. Open Registry Editor (you might need admin rights, I didn't).
+2. Export your current registry entries so you have a backup, just in case.
+    - Click "File" in the top left, then "Export." Name and put the file where you want.
+2. Using the left-side navigation, go to:
+`Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\PowerSettings\54533251-82be-4824-96c1-47b60b740d00\be337238-0d82-4146-a960-4f3749d470c7`
     - **Make damn sure you're in the correct place before proceeding.**
     - You should see these essentially... 
     ```

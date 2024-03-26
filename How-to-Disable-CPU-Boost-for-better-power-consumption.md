@@ -1,0 +1,26 @@
+[Technical](https://www.reddit.com/r/ROGAlly/search?q=flair_name%3A%22Technical%22&restrict_sr=1)
+# It can be done via Windows 11 Power Profile.
+
+1. Open Registry Editor with Admin Rights.
+
+2. Go to: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\PowerSettings\54533251-82be-4824-96c1-47b60b740d00\be337238-0d82-4146-a960-4f3749d470c7
+
+3. Click Attributes.
+
+4. Change Value data to 2
+
+5. Open Power Options and then the Turbo Plan.
+
+6. Select change advanced power settings.
+
+7. Open Processor power management.
+
+8. Open Processor performance boost mode.
+
+9. Change Aggressive to Disabled for both options.
+
+10. Hit Apply.
+
+11. Change for other power plans you plan to use.
+
+Credit & Video Walk Though: https://www.youtube.com/watch?v=l2gjCyrxo7U

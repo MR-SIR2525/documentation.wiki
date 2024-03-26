@@ -10,3 +10,4 @@ You can find:
 - ### [Curl and SNI](https://chat.openai.com/share/dd7bedad-8598-40f9-a0bc-d57012a6165c)
 - ### [Why is my computer not showing the second Windows boot option?](https://github.com/MR-SIR2525/fractal-documentation/wiki/Why-is-my-computer-not-showing-the-second-Windows-boot-option%3F)
 - ### [CPU Turbo Boost Options Explained](https://sl.bing.net/dD50zKG75rw)
+- ### [How to Disable CPU Turbo Boost for Improved Power Consumption](https://github.com/MR-SIR2525/fractal-documentation/wiki/How-to-Disable-CPU-Boost-for-better-power-consumption)

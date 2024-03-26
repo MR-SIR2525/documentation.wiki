@@ -12,8 +12,8 @@
     Name         Type          Data
     (Default)    REG_SZ        (value not set)
     Attributes   REG_DWORD     0x00000001
-    Description  REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-727,Specify how processors...
-    FriendlyName REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-728,Processor performance ...
+    Description  REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-727,Specify how processors select a target frequency when allowed...
+    FriendlyName REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-728,Processor performance boost mode
     ```
 
 3. Click Attributes.

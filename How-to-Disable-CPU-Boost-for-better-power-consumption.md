@@ -1,5 +1,5 @@
 [Technical](https://www.reddit.com/r/ROGAlly/search?q=flair_name%3A%22Technical%22&restrict_sr=1)
-# It can be done via Windows 11 Power Profile.
+### Adding the setting to Power Plan advanced options:
 
 1. Open Registry Editor with Admin Rights.
 

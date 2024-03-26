@@ -2,25 +2,25 @@
 ### Adding the setting to Power Plan advanced options:
 
 1. Open Registry Editor with Admin Rights.
-
 2. Go to: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Power\PowerSettings\54533251-82be-4824-96c1-47b60b740d00\be337238-0d82-4146-a960-4f3749d470c7
+    - **Make damn sure you're in the correct place before proceeding.**
+    - You should see these essentially... 
+    ```
+    Name         Type          Data
+    (Default)    REG_SZ        (value not set)
+    Attributes   REG_DWORD     0x00000001
+    Description  REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-727,Specify how processors...
+    FriendlyName REG_EXPAND_SZ @%SystemRoot%\system32\powrprof.dll,-728,Processor performance ...
+    ```
 
 3. Click Attributes.
-
 4. Change Value data to 2
-
 5. Open Power Options and then the Turbo Plan.
-
 6. Select change advanced power settings.
-
 7. Open Processor power management.
-
 8. Open Processor performance boost mode.
-
 9. Change Aggressive to Disabled for both options.
-
 10. Hit Apply.
-
 11. Change for other power plans you plan to use.
 
 Credit & Video Walk Though: https://www.youtube.com/watch?v=l2gjCyrxo7U
